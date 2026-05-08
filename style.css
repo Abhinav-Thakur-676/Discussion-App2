@@ -1,0 +1,123 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#f4f4f4;
+}
+
+.container{
+  display:flex;
+  height:100vh;
+}
+
+/* LEFT */
+
+.left-pane{
+  width:35%;
+  background:white;
+  border-right:2px solid #ddd;
+  padding:20px;
+  overflow-y:auto;
+}
+
+#newQuestionBtn{
+  width:100%;
+  padding:12px;
+  margin-bottom:10px;
+  border:none;
+  background:black;
+  color:white;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+#searchInput{
+  width:100%;
+  padding:12px;
+  margin-bottom:20px;
+  border:1px solid #ccc;
+  border-radius:6px;
+}
+
+.question-box{
+  background:#f8f8f8;
+  padding:15px;
+  margin-bottom:15px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.question-box h3{
+  margin-bottom:10px;
+}
+
+/* RIGHT */
+
+.right-pane{
+  width:65%;
+  padding:20px;
+  overflow-y:auto;
+}
+
+/* FORM */
+
+form{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+input,
+textarea{
+  padding:12px;
+  border:1px solid #ccc;
+  border-radius:6px;
+  font-size:16px;
+}
+
+textarea{
+  resize:none;
+  height:120px;
+}
+
+button{
+  padding:12px;
+  border:none;
+  border-radius:6px;
+  background:black;
+  color:white;
+  cursor:pointer;
+}
+
+.resolve-btn{
+  background:red;
+  margin-top:20px;
+}
+
+/* RESPONSE */
+
+.response-box{
+  background:white;
+  border:1px solid #ddd;
+  padding:12px;
+  margin-top:10px;
+  border-radius:6px;
+}
+
+/* VOTES */
+
+.vote-section{
+  margin-top:10px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.vote-btn{
+  padding:5px 10px;
+  background:#444;
+}

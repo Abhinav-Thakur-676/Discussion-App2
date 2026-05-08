@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Discussion App D2</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- LEFT PANE -->
+
+    <div class="left-pane">
+
+      <button id="newQuestionBtn">
+        New Question
+      </button>
+
+      <input type="text" id="searchInput" placeholder="Search Questions...">
+
+      <div id="questionList"></div>
+
+    </div>
+
+    <!-- RIGHT PANE -->
+
+    <div class="right-pane" id="rightPane">
+
+      <h2>Ask Question</h2>
+
+      <form id="questionForm">
+
+        <input type="text" id="title" placeholder="Title" required>
+
+        <textarea id="question" placeholder="Your Question" required></textarea>
+
+        <button type="submit">
+          Submit
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
